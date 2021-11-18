@@ -1,1 +1,3 @@
 - [Proces]()
+- [Barchart]()
+- [Data updaten]()
