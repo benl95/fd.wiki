@@ -1,3 +1,3 @@
-* [Proces]()
+* [Logboek]()
 * [Barchart]()
 * [Data updaten]()
