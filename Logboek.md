@@ -66,6 +66,25 @@ Besloten Next.JS uit het project te halen, omdat ik nu twee dingen tegelijk moet
 - D3 documentatie gelezen
 - Naar D3 voorbeelden gekeken op Observable
 
+### Waar loop ik tegen aan?
+
+-
+
 ### Wat ga ik morgen doen?
 
 Een barchart maken.
+
+## 12-11-2021
+
+### Wat heb ik gedaan?
+
+- Barchart gemaakt aan de hand van Curran Kelleher tutorial.
+- Eigen data ingeladen
+
+### Waar loop ik tegen aan?
+
+Op dit moment nog niks het is me gelukt om een barchart te maken en vervolgens eigen data in te laden.
+
+### Wat ga ik morgen doen?
+
+Weekend. 
