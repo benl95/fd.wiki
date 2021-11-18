@@ -88,3 +88,49 @@ Op dit moment nog niks het is me gelukt om een barchart te maken en vervolgens e
 ### Wat ga ik morgen doen?
 
 Weekend. 
+
+## 15-11-2021
+
+### Wat heb ik gedaan?
+
+- Labels toegevoegd aan de barchart
+- De x en y axis gecustomized
+- D3 module opgeschoond en logica opgesplitst in verschillende modules
+
+### Waar loop ik tegen aan?
+
+Het opsplitsen van D3 logica gaat af en toe nog wat stroef. 
+
+### Wat ga ik morgen doen?
+
+Werken aan de update functie.
+
+## 15-11-2021
+
+### Wat heb ik gedaan?
+
+Update feature afgemaakt. Gebruiker kan nu data bekijken van een andere crypto coin a.d.h.v. keuzes in een dropdown menu.
+
+### Waar loop ik tegen aan?
+
+De D3 module is nu erg messy, de code moet opgeschoond worden en opgesplitst in verschillende modules.
+
+### Wat ga ik morgen doen?
+
+Code refactoren.
+
+## 16-11-2021
+
+### Wat heb ik gedaan?
+
+- Logica in modules opgesplitst
+- D3 Module opgeschoond, er wordt nu een `selector.join` gebruikt in plaats van een enter(), exit() en update().
+
+### Waar loop ik tegen aan?
+
+Op dit moment niks, de visualisatie is zo goed als af.
+
+### Wat ga ik morgen doen?
+
+De repo deployen en aan documentatie
+
