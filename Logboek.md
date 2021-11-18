@@ -134,3 +134,32 @@ Op dit moment niks, de visualisatie is zo goed als af.
 
 De repo deployen en aan documentatie
 
+## 17-11-2021
+
+### Wat heb ik gedaan?
+
+- Repo deployed naar netlify
+- Documentatie geschreven
+
+### Waar loop ik tegen aan?
+
+-
+
+### Wat ga ik morgen doen?
+
+Documentatie schrijve, laatste puntjes op de i zetten. 
+
+## 18-11-2021
+
+### Wat heb ik gedaan?
+
+- Documentatie afgemaakt
+- Project ingeleverd
+
+### Waar loop ik tegen aan?
+
+-
+
+### Wat ga ik morgen doen?
+
+-
