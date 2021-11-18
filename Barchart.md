@@ -88,3 +88,7 @@ const x = chart
 
 x.call(xAxis.tickFormat(formatNumber).tickSize(-innerHeight))
 ``` 
+
+Uiteindelijke resultaat:
+
+<img width="774" alt="result" src="https://user-images.githubusercontent.com/43675725/142421777-e1df66bf-2c62-4150-9a41-b42a49354c33.png">
